@@ -1,0 +1,55 @@
+{
+  "routines": [
+    {
+      "id": "r_morning",
+      "title": "Morning Routine",
+      "timeOfDay": "7:30 AM",
+      "badge": { "id": "b_sunrise", "name": "Morning Star", "icon": "☀️", "message": "Great job finishing your morning steps!" },
+      "steps": [
+        { "id": "s1", "order": 1, "title": "Wake Up & Stretch", "durationSec": 120, "icon": " stretching", "emoji": "🙆", "hint": "Take 3 slow deep breaths." },
+        { "id": "s2", "order": 2, "title": "Use the Bathroom", "durationSec": 180, "icon": "bathroom", "emoji": "🚻", "hint": "Flush and wash hands with soap." },
+        { "id": "s3", "order": 3, "title": "Brush Teeth", "durationSec": 120, "icon": "toothbrush", "emoji": "🪥", "hint": "Brush top and bottom teeth until timer finishes." },
+        { "id": "s4", "order": 4, "title": "Wash Face", "durationSec": 60, "icon": "face", "emoji": "🧼", "hint": "Splash cool water and dry with towel." },
+        { "id": "s5", "order": 5, "title": "Get Dressed", "durationSec": 300, "icon": "clothes", "emoji": "👕", "hint": "Put on shirt, pants, and socks." },
+        { "id": "s6", "order": 6, "title": "Eat Breakfast", "durationSec": 600, "icon": "breakfast", "emoji": "🥣", "hint": "Sit calmly and finish food and water." }
+      ]
+    },
+    {
+      "id": "r_school",
+      "title": "School Bag & Ready",
+      "timeOfDay": "8:30 AM",
+      "badge": { "id": "b_explorer", "name": "Ready Explorer", "icon": "🎒", "message": "Everything is packed and ready for school!" },
+      "steps": [
+        { "id": "s7", "order": 1, "title": "Pack Water Bottle", "durationSec": 60, "icon": "water", "emoji": "🍶", "hint": "Check that the cap is closed tight." },
+        { "id": "s8", "order": 2, "title": "Pack Lunch & Snack", "durationSec": 90, "icon": "lunch", "emoji": "🍱", "hint": "Place lunchbox inside main pocket." },
+        { "id": "s9", "order": 3, "title": "Check Homework Folder", "durationSec": 90, "icon": "folder", "emoji": "📁", "hint": "Put notebook and pencil pouch in bag." },
+        { "id": "s10", "order": 4, "title": "Put On Shoes", "durationSec": 180, "icon": "shoes", "emoji": "👟", "hint": "Left shoe, right shoe, fasten straps." }
+      ]
+    },
+    {
+      "id": "r_calm",
+      "title": "Sensory Calm-Down",
+      "timeOfDay": "Anytime",
+      "badge": { "id": "b_zen", "name": "Calm Hero", "icon": "🌿", "message": "You took great care of your feelings." },
+      "steps": [
+        { "id": "s11", "order": 1, "title": "Move to Quiet Space", "durationSec": 60, "icon": "quiet", "emoji": "🛋️", "hint": "Step away from bright lights or loud noise." },
+        { "id": "s12", "order": 2, "title": "Put On Headphones / Ear Defenders", "durationSec": 60, "icon": "headphones", "emoji": "🎧", "hint": "Lower sensory noise around you." },
+        { "id": "s13", "order": 3, "title": "5-Finger Slow Breathing", "durationSec": 120, "icon": "breathe", "emoji": "🖐️", "hint": "Breathe in going up a finger, breathe out going down." },
+        { "id": "s14", "order": 4, "title": "Drink Cool Water", "durationSec": 60, "icon": "water", "emoji": "💧", "hint": "Take slow sips of water." }
+      ]
+    },
+    {
+      "id": "r_bedtime",
+      "title": "Bedtime Wind-Down",
+      "timeOfDay": "8:30 PM",
+      "badge": { "id": "b_moon", "name": "Sleepy Moon", "icon": "🌙", "message": "All done for today. Goodnight!" },
+      "steps": [
+        { "id": "s15", "order": 1, "title": "Put Away Toys", "durationSec": 180, "icon": "toys", "emoji": "🧸", "hint": "Place toys back into the bin." },
+        { "id": "s16", "order": 2, "title": "Change into Pajamas", "durationSec": 240, "icon": "pajamas", "emoji": "🛌", "hint": "Put on soft, comfortable night clothes." },
+        { "id": "s17", "order": 3, "title": "Brush Teeth", "durationSec": 120, "icon": "toothbrush", "emoji": "🪥", "hint": "Brush gently for 2 minutes." },
+        { "id": "s18", "order": 4, "title": "Read 1 Story", "durationSec": 300, "icon": "book", "emoji": "📖", "hint": "Quiet reading time with dim lights." },
+        { "id": "s19", "order": 5, "title": "Lights Off & Sleep", "durationSec": 60, "icon": "sleep", "emoji": "💤", "hint": "Close eyes and rest." }
+      ]
+    }
+  ]
+}

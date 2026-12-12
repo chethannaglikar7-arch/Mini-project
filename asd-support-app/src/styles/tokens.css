@@ -1,0 +1,26 @@
+:root {
+  /* Low-Stimulation Pastel & Muted Palette (No Neon/Flashing Colors) */
+  --bg-primary: #FAF9F6;        /* Warm off-white background */
+  --bg-card: #FFFFFF;           /* Clean card surface */
+  --bg-subtle: #EEF2F0;         /* Soft sage-grey container */
+
+  /* Category Muted Tints */
+  --tint-needs: #E3F0EC;        /* Calm mint */
+  --tint-food: #FDF3E7;         /* Soft peach/cream */
+  --tint-emotions: #EAEAF7;     /* Muted lavender */
+  --tint-actions: #E6F0FA;      /* Soft sky blue */
+
+  /* Text & Borders */
+  --text-primary: #2D3748;      /* High readability dark slate (softer than #000) */
+  --text-secondary: #5A6778;
+  --border-subtle: #CBD5E1;
+  --accent-calm: #4A7C7E;         /* Muted teal for active states */
+  --success-soft: #689F77;      /* Gentle green for completed tasks */
+
+  /* Touch Targets & Spacing */
+  --min-touch-size: 56px;
+  --card-min-height: 136px;
+  --grid-gap: 18px;
+  --radius-lg: 16px;
+  --font-family: 'Inter', 'Nunito', system-ui, sans-serif;
+}

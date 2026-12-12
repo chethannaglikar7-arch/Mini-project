@@ -1,0 +1,51 @@
+{
+  "categories": [
+    { "id": "needs", "label": "Immediate Needs", "tint": "#E3F0EC" },
+    { "id": "food", "label": "Food & Drink", "tint": "#FDF3E7" },
+    { "id": "emotions", "label": "Feelings", "tint": "#EAEAF7" },
+    { "id": "actions", "label": "Actions", "tint": "#E6F0FA" },
+    { "id": "people", "label": "People & Places", "tint": "#F4ECE8" }
+  ],
+  "cards": [
+    { "id": "c01", "category": "needs", "label": "Water", "speech": "I would like some water, please.", "icon": "💧" },
+    { "id": "c02", "category": "needs", "label": "Toilet", "speech": "I need to use the bathroom.", "icon": "🚻" },
+    { "id": "c03", "category": "needs", "label": "Help", "speech": "Can you please help me?", "icon": "🤝" },
+    { "id": "c04", "category": "needs", "label": "Break", "speech": "I need a quiet break right now.", "icon": "🛋️" },
+    { "id": "c05", "category": "needs", "label": "Too Loud", "speech": "It is too loud for me here.", "icon": "🔇" },
+    { "id": "c06", "category": "needs", "label": "Pain / Hurt", "speech": "Something hurts. I do not feel well.", "icon": "🩹" },
+    { "id": "c07", "category": "needs", "label": "Yes", "speech": "Yes.", "icon": "✅" },
+    { "id": "c08", "category": "needs", "label": "No", "speech": "No, thank you.", "icon": "❌" },
+
+    { "id": "c09", "category": "food", "label": "Hungry", "speech": "I am hungry.", "icon": "🍽️" },
+    { "id": "c10", "category": "food", "label": "Apple", "speech": "I want an apple.", "icon": "🍎" },
+    { "id": "c11", "category": "food", "label": "Rice / Meal", "speech": "I want my meal.", "icon": "🍚" },
+    { "id": "c12", "category": "food", "label": "Milk / Juice", "speech": "I would like something to drink.", "icon": "🥛" },
+    { "id": "c13", "category": "food", "label": "Snack", "speech": "Can I have a snack?", "icon": "🍘" },
+    { "id": "c14", "category": "food", "label": "All Done", "speech": "I am finished eating.", "icon": "🥣" },
+    { "id": "c15", "category": "food", "label": "More", "speech": "I want more, please.", "icon": "➕" },
+
+    { "id": "c16", "category": "emotions", "label": "Happy", "speech": "I feel happy.", "icon": "😊" },
+    { "id": "c17", "category": "emotions", "label": "Sad", "speech": "I feel sad.", "icon": "😢" },
+    { "id": "c18", "category": "emotions", "label": "Tired", "speech": "I am tired and want to rest.", "icon": "😴" },
+    { "id": "c19", "category": "emotions", "label": "Frustrated", "speech": "I am feeling frustrated.", "icon": "😣" },
+    { "id": "c20", "category": "emotions", "label": "Scared", "speech": "I feel scared.", "icon": "😨" },
+    { "id": "c21", "category": "emotions", "label": "Calm", "speech": "I feel calm and ready.", "icon": "😌" },
+    { "id": "c22", "category": "emotions", "label": "Excited", "speech": "I am excited!", "icon": "🌟" },
+
+    { "id": "c23", "category": "actions", "label": "Play", "speech": "I want to play.", "icon": "🧸" },
+    { "id": "c24", "category": "actions", "label": "Read Book", "speech": "Let us read a book.", "icon": "📖" },
+    { "id": "c25", "category": "actions", "label": "Draw", "speech": "I want to draw or color.", "icon": "🖍️" },
+    { "id": "c26", "category": "actions", "label": "Listen Music", "speech": "I want to listen to gentle music.", "icon": "🎧" },
+    { "id": "c27", "category": "actions", "label": "Go Outside", "speech": "Can we go outside?", "icon": "🌳" },
+    { "id": "c28", "category": "actions", "label": "Sleep", "speech": "I am ready to go to sleep.", "icon": "🛏️" },
+    { "id": "c29", "category": "actions", "label": "Stop", "speech": "Please stop.", "icon": "✋" },
+
+    { "id": "c30", "category": "people", "label": "Mom", "speech": "I want Mom.", "icon": "👩" },
+    { "id": "c31", "category": "people", "label": "Dad", "speech": "I want Dad.", "icon": "👨" },
+    { "id": "c32", "category": "people", "label": "Teacher", "speech": "I need my teacher.", "icon": "🧑‍🏫" },
+    { "id": "c33", "category": "people", "label": "Home", "speech": "I want to go home.", "icon": "🏠" },
+    { "id": "c34", "category": "people", "label": "School", "speech": "Time for school.", "icon": "🏫" },
+    { "id": "c35", "category": "people", "label": "Friend", "speech": "I want to see my friend.", "icon": "🧒" },
+    { "id": "c36", "category": "people", "label": "Quiet Room", "speech": "Take me to the quiet room.", "icon": "🚪" }
+  ]
+}
